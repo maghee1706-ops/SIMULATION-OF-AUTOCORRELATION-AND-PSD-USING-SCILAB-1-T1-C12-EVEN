@@ -40,7 +40,13 @@ If any Error, correct it in code and execute again
 Verify the generated waveform using Tabulation and Model Waveform
 
 PROGRAM:
+<img width="1144" height="1600" alt="image" src="https://github.com/user-attachments/assets/c2ce55be-06bf-4cd7-9ee1-dd6c96c23b1a" />
+<img width="1566" height="1600" alt="image" src="https://github.com/user-attachments/assets/4bae5ec1-6173-4ad7-8da5-a08b5b7fef37" />
+
 
 OUTPUT:
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/5c055b40-e3f5-402d-bc77-b6e7e112b29b" />
+
 
 RESULT:
+Thus autocorrelated is simulated using scilab and executed successfully
